@@ -1,0 +1,4 @@
+Paleta,Cores Originais,Cores Otimizadas,Min DeltaE00 (Antes),Min DeltaE00 (Depois),Min Contraste WCAG (Antes),Min Contraste WCAG (Depois),Pares Aprovados Antes (%),Pares Aprovados Depois (%)
+Semaforo Classico (UI Status),"#D32F2F, #388E3C, #FBC02D, #1976D2","#272000, #4AAA50, #F1FE2B, #445F68",5.16,23.67,1.03,2.29,12.5,50.0
+Pastel Dashboard (Baixo Contraste),"#F4A261, #E9C46A, #A8DADC, #B5E48C","#380F00, #6B5A05, #96A283, #DEFEC0",4.22,22.01,1.02,2.43,0.0,50.0
+Arco-Iris Cientifico (Jet/Rainbow),"#E63946, #2A9D8F, #8AC926, #FFCA3A","#1C1C00, #006365, #92A300, #C2FFC4",3.82,25.81,1.01,2.3,8.3,50.0
