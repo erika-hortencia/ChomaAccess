@@ -72,7 +72,7 @@ Na aba **"3. Experimentos e Exportacao"** da aplicação web — ou executando d
 python3 -c "from chroma_access.experiments import export_article_figures; print(export_article_figures())"
 ```
 
-O sistema exporta automaticamente para `outputs/` figuras em **300 dpi** (`fig_simulacao_paletas.png` e `fig_comparativo_delta_e.png`) e a tabela `resultados_benchmark.csv` pronta para inserção no template LaTeX do evento.
+O sistema exporta automaticamente para `outputs/` figuras em **300 dpi** (`fig_simulacao_paletas.png` e `fig_comparativo_delta_e.png`) e a tabela `resultados_benchmark.csv`.
 
 ---
 
